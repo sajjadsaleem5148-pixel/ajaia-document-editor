@@ -1,0 +1,66 @@
+{
+    "name": "ajaia-document-editor",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint",
+        "typecheck": "next typegen && tsc --noEmit",
+        "test": "vitest run",
+        "test:e2e": "playwright test",
+        "seed": "tsx --env-file-if-exists=.env.local scripts/seed.ts",
+        "test:live": "node --env-file-if-exists=.env.local scripts/live-test.mjs"
+    },
+    "dependencies": {
+        "@tanstack/react-query": "^5.108.9",
+        "@tiptap/core": "^3.35.3",
+        "@tiptap/html": "^3.35.3",
+        "@tiptap/pm": "^3.35.3",
+        "@tiptap/react": "^3.35.3",
+        "@tiptap/starter-kit": "^3.35.3",
+        "axios": "^1.22.0",
+        "class-variance-authority": "^0.7.1",
+        "cn": "^0.5.2",
+        "firebase": "^13.5.1",
+        "firebase-admin": "^14.7.0",
+        "happy-dom": "^21.0.4",
+        "jose": "^6.3.1",
+        "lucide-react": "^1.94.0",
+        "mammoth": "^1.13.1",
+        "marked": "^18.4.2",
+        "next": "16.5.3",
+        "next-themes": "^0.4.6",
+        "radix-ui": "^1.9.1",
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "server-only": "^0.0.1",
+        "shadcn": "^4.24.1",
+        "sonner": "^2.0.8",
+        "tw-animate-css": "^1.5.0",
+        "zod": "^4.6.7"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.66.1",
+        "@tailwindcss/turbopack": "4.3.3",
+        "@types/node": "^24.19.5",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^10",
+        "eslint-config-next": "16.5.3",
+        "jszip": "^3.10.2",
+        "tailwindcss": "4.3.3",
+        "tsx": "^4.23.16",
+        "typescript": "^5",
+        "vitest": "^5.1.2"
+    },
+    "engines": {
+        "node": ">=24"
+    },
+    "allowScripts": {
+        "esbuild": true,
+        "protobufjs@7.6.6": true,
+        "@firebase/util@1.15.4": true
+    }
+}
